@@ -11,7 +11,6 @@
 - 🔭 Currently working as **Associate Data Scientist at Relanto Global**
 - 🤖 Specialized in **Generative AI, LLMs, Predictive Analytics & NLP**
 - ☁️ Experienced with **GCP, Docker, Snowflake, Python**
-- 🎓 Incoming **MS Information Science student** at a top US university, Fall 2026
 - 🌱 Currently building skills in **Azure ML, PyTorch, LangChain, FastAPI**
 - 📫 Reach me at: **krishnachaitanyareddykothakapu@gmail.com**
 
