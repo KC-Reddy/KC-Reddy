@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Krishna Chaitanya Reddy 👋</h1>
 
 <p align="center">
-  <b>Data Scientist | AI/ML Engineer | Generative AI | Incoming MS Student @ US University, Fall 2026</b>
+  <b>Data Scientist | AI/ML Engineer | Generative AI |</b>
 </p>
 
 ---
