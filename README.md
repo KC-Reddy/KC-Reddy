@@ -1,17 +1,18 @@
 <h1 align="center">Hi, I'm Krishna Chaitanya Reddy 👋</h1>
 
 <p align="center">
-  <b>Data Scientist | AI/ML Engineer | Generative AI |</b>
+  <b>Data Scientist | AI/ML Engineer | Generative AI</b>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working as **Associate Data Scientist at Relanto Global**
-- 🤖 Specialized in **Generative AI, LLMs, Predictive Analytics & NLP**
-- ☁️ Experienced with **GCP, Docker, Snowflake, Python**
-- 🌱 Currently building skills in **Azure ML, PyTorch, LangChain, FastAPI**
+- 🔭 Data Scientist at **Relanto Global**
+- 🤖 I work on machine learning, LLM applications and predictive analytics
+- ☁️ Experience with **GCP, Docker, Snowflake and Python**
+- 🌱 Currently learning **Azure ML, PyTorch, LangChain and FastAPI**
+- 🌐 Portfolio: [kc-reddy.github.io](https://kc-reddy.github.io)
 - 📫 Reach me at: **krishnachaitanyareddykothakapu@gmail.com**
 
 ---
@@ -33,33 +34,17 @@
 
 ### 🚀 Projects
 
-| Project | Description | Tech |
+| Project | What it does | Tech |
 |---|---|---|
-| 🔄 Churn Prediction ML | End-to-end ML pipeline for subscription churn prediction | Python, Scikit-learn, Pandas |
-| 🤖 RAG Chatbot | Conversational AI with retrieval-augmented generation | OpenAI API, LangChain, FAISS |
-| ☁️ Azure ML Deployment | ML model training, deployment and monitoring on Azure | Azure ML, FastAPI, Docker |
-| 👁️ Computer Vision System | Real-time object detection and size measurement | Python, OpenCV, Deep Learning |
-
-> 🔨 *Projects being built — repos coming soon*
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KC-Reddy&show_icons=true&theme=default&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KC-Reddy&layout=compact&theme=default&hide_border=true" width="40%"/>
-</p>
+| [pdf-qa-rag](https://github.com/KC-Reddy/pdf-qa-rag) | Ask questions about a PDF and get answers with page citations | Python, scikit-learn, Streamlit |
+| [sciml-agent](https://github.com/KC-Reddy/sciml-agent) | LLM agents that design and refine physics-informed neural networks for PDEs, compared against two baselines | Python, PyTorch, DeepXDE |
+| [prompt-strategy-evaluator](https://github.com/KC-Reddy/prompt-strategy-evaluator) | Benchmarks four prompting strategies across four task types | Python, pandas |
+| [ai-news-aggregator](https://github.com/KC-Reddy/ai-news-aggregator) | Collects articles from RSS, YouTube and blogs, then summarizes them into a digest | Python, SQLAlchemy, PostgreSQL |
+| [relanto-auction](https://github.com/KC-Reddy/relanto-auction) | Live bidding site built for the Relanto Cricket League | JavaScript, Firebase |
+| [python-fundamentals](https://github.com/KC-Reddy/python-fundamentals) | Study notes and practice scripts for Python, NumPy and pandas | Python |
 
 ---
 
 ### 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:krishnachaitanyareddykothakapu@gmail.com)
-
----
-
-<p align="center">
-  <i>⚡ Building in public — 5 months to MS @ US University | AI/ML portfolio in progress</i>
-</p>
